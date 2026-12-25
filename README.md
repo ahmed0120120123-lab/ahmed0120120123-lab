@@ -32,21 +32,25 @@ Computer science student at HTI, working towards data engineering. I care about 
 ### Toolbox
 
 <p>
-  <img alt="Python" src="https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=2DD4BF">
-  <img alt="SQL" src="https://img.shields.io/badge/SQL-0d1117?style=flat-square&logo=postgresql&logoColor=2DD4BF">
-  <img alt="Snowflake" src="https://img.shields.io/badge/Snowflake-0d1117?style=flat-square&logo=snowflake&logoColor=2DD4BF">
-  <img alt="dbt" src="https://img.shields.io/badge/dbt-0d1117?style=flat-square&logo=dbt&logoColor=2DD4BF">
-  <img alt="Airflow" src="https://img.shields.io/badge/Airflow-0d1117?style=flat-square&logo=apacheairflow&logoColor=2DD4BF">
-  <img alt="Apache Spark" src="https://img.shields.io/badge/Spark-0d1117?style=flat-square&logo=apachespark&logoColor=2DD4BF">
-  <img alt="Kafka" src="https://img.shields.io/badge/Kafka-0d1117?style=flat-square&logo=apachekafka&logoColor=2DD4BF">
-  <img alt="Docker" src="https://img.shields.io/badge/Docker-0d1117?style=flat-square&logo=docker&logoColor=2DD4BF">
-  <img alt="Linux" src="https://img.shields.io/badge/Linux-0d1117?style=flat-square&logo=linux&logoColor=2DD4BF">
-  <img alt="Git" src="https://img.shields.io/badge/Git-0d1117?style=flat-square&logo=git&logoColor=2DD4BF">
-  <img alt="Pandas" src="https://img.shields.io/badge/Pandas-0d1117?style=flat-square&logo=pandas&logoColor=2DD4BF">
+  <img height="44" alt="Python" src="https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=2DD4BF">
+  <img height="44" alt="SQL" src="https://img.shields.io/badge/SQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=2DD4BF">
+  <img height="44" alt="Snowflake" src="https://img.shields.io/badge/Snowflake-0d1117?style=for-the-badge&logo=snowflake&logoColor=2DD4BF">
+  <img height="44" alt="dbt" src="https://img.shields.io/badge/dbt-0d1117?style=for-the-badge&logo=dbt&logoColor=2DD4BF">
+  <img height="44" alt="Airflow" src="https://img.shields.io/badge/Airflow-0d1117?style=for-the-badge&logo=apacheairflow&logoColor=2DD4BF">
+  <img height="44" alt="Apache Spark" src="https://img.shields.io/badge/Spark-0d1117?style=for-the-badge&logo=apachespark&logoColor=2DD4BF">
+  <img height="44" alt="Kafka" src="https://img.shields.io/badge/Kafka-0d1117?style=for-the-badge&logo=apachekafka&logoColor=2DD4BF">
+  <img height="44" alt="Docker" src="https://img.shields.io/badge/Docker-0d1117?style=for-the-badge&logo=docker&logoColor=2DD4BF">
+  <img height="44" alt="Linux" src="https://img.shields.io/badge/Linux-0d1117?style=for-the-badge&logo=linux&logoColor=2DD4BF">
+  <img height="44" alt="Git" src="https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=2DD4BF">
+  <img height="44" alt="Pandas" src="https://img.shields.io/badge/Pandas-0d1117?style=for-the-badge&logo=pandas&logoColor=2DD4BF">
 </p>
 
 ---
 
 <p align="center">
   <i>Open to data engineering internships and junior roles — <a href="mailto:ahmed0120120123@gmail.com">ahmed0120120123@gmail.com</a></i>
+</p>
+
+<p align="center">
+  <img src="footer.png" alt="Let's turn data into decisions" width="100%">
 </p>
